@@ -7,7 +7,6 @@ Sprint Backup is a lightweight, portable Windows utility designed to back up fol
 ================================================================================
 Utility leggera per Windows per backup automatici in ZIP (Auto-Split 3.8 GB) e gestione servizi SQL Server | Lightweight Windows backup &amp; SQL Server manager (by Ziogae)
 ================================================================================
-  SPRINT BACKUP - Gestione Backup Universale per Windows
   Sviluppato da Ziogae  |  Release: Dicembre 2026
 ================================================================================
 
