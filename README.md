@@ -3,7 +3,7 @@
 </p>
 
 # Sprint-Backup
-Sprint Backup is a lightweight, portable Windows utility designed to back up folders, individual files, and SQL Server databases into standard ZIP archives, compatible with any external hard drive or USB flash drive.
+Sprint Backup is a lightweight, portable Windows utility designed to back up folders, individual files, and Backup SQL Server databases into standard ZIP archives, compatible with any external hard drive or USB flash drive.
 ================================================================================
 Utility leggera per Windows per backup automatici in ZIP (Auto-Split 3.8 GB) e gestione servizi SQL Server | Lightweight Windows backup &amp; SQL Server manager (by Ziogae)
 ================================================================================
