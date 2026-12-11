@@ -5,8 +5,7 @@
 # Sprint-Backup
 Sprint Backup is a lightweight, portable Windows utility designed to back up folders, individual files, and Backup SQL Server databases into standard ZIP archives, compatible with any external hard drive or USB flash drive.
 ================================================================================
-Utility leggera per Windows per backup automatici in ZIP (Auto-Split 3.8 GB) e gestione servizi SQL Server | Lightweight Windows backup &amp; SQL Server manager (by Ziogae)
-================================================================================
+  SPRINT BACKUP - Gestione Backup Universale per Windows
   Sviluppato da Ziogae  |  Release: Dicembre 2026
 ================================================================================
 
@@ -15,17 +14,25 @@ Utility leggera per Windows per backup automatici in ZIP (Auto-Split 3.8 GB) e g
 1. COS'E' SPRINT BACKUP
 Sprint Backup e' un'utility leggera e portatile per Windows che permette di 
 mettere al sicuro cartelle, singoli file e database SQL Server in archivi ZIP 
-standard, compatibili con qualsiasi disco esterno o chiavetta USB.
+standard (o tramite copia diretta non compressa), compatibili con qualsiasi 
+disco esterno o chiavetta USB.
 
 Caratteristiche principali:
 - Compressione in formato ZIP universale con suddivisione automatica a 3.8 GB 
-  (Auto-Split), ideale per qualsiasi file system (NTFS, exFAT, FAT32).
+  (Auto-Split), ideale per qualsiasi file system (NTFS, exFAT, FAT32), oppure 
+  copia diretta dei file senza compressione.
 - Arresto e riavvio automatico e sicuro dei servizi SQL Server selezionati.
 - Pianificazione automatica giornaliera e settimanale su percorsi dedicati.
 - Rotazione automatica delle copie storiche per non riempire il disco.
 - Interfaccia bilingue (Italiano / Inglese) selezionabile in alto a destra.
 
-2. INSTALLAZIONE E PRIMO AVVIO
+2. REQUISITI DI SISTEMA
+- Sistemi Operativi supportati: Windows 10, Windows 11, Windows Server 2016 
+  o versioni successive (64-bit e 32-bit).
+- Requisiti aggiuntivi: Nessuno (software portatile, utilizza i componenti 
+  nativi di Windows).
+
+3. INSTALLAZIONE E PRIMO AVVIO
 Sprint Backup non richiede installazione.
 1. Estrai il contenuto dello ZIP in una cartella permanente sul tuo PC 
    (esempio: C:\SprintBackup).
@@ -38,7 +45,7 @@ Sprint Backup non richiede installazione.
 5. Clicca su "Icona Desktop" all'interno del programma per creare il 
    collegamento rapido sul tuo Desktop.
 
-3. VERSIONE FREE E PASSAGGIO A PRO (ILLIMITATO)
+4. VERSIONE FREE E PASSAGGIO A PRO (ILLIMITATO)
 - Versione FREE: gratuita senza scadenza, permette di salvare fino a 3 
   cartelle o file.
 - Versione PRO (9,99 EUR una tantum): rimuove ogni limite di cartelle e file 
@@ -58,18 +65,26 @@ Per attivare la versione PRO:
 
 1. WHAT IS SPRINT BACKUP
 Sprint Backup is a lightweight, portable Windows utility designed to back up 
-folders, individual files, and SQL Server databases into standard ZIP archives, 
-compatible with any external hard drive or USB flash drive.
+folders, individual files, and SQL Server databases into standard ZIP archives 
+(or via direct uncompressed copy), compatible with any external hard drive or 
+USB flash drive.
 
 Key features:
 - Standard ZIP compression with automatic 3.8 GB volume splitting (Auto-Split), 
-  compatible with any file system (NTFS, exFAT, FAT32).
+  compatible with any file system (NTFS, exFAT, FAT32), or direct file copy 
+  without compression.
 - Automatic and safe stop/restart of selected SQL Server services.
 - Built-in daily and weekly automatic scheduling on dedicated paths.
 - Automatic retention management (rotates and deletes older backup copies).
 - Bilingual interface (Italian / English) switchable from the top bar.
 
-2. INSTALLATION AND FIRST LAUNCH
+2. SYSTEM REQUIREMENTS
+- Supported Operating Systems: Windows 10, Windows 11, Windows Server 2016 
+  or later (64-bit and 32-bit).
+- Additional Requirements: None (portable software, uses native Windows 
+  components).
+
+3. INSTALLATION AND FIRST LAUNCH
 Sprint Backup is portable and requires no installation.
 1. Extract the ZIP archive into a permanent folder on your PC 
    (e.g., C:\SprintBackup).
@@ -81,7 +96,7 @@ Sprint Backup is portable and requires no installation.
    Scheduler and SQL Server services.
 5. Click "Desktop Icon" inside the app to create a shortcut on your Desktop.
 
-3. FREE VERSION AND PRO UPGRADE (UNLIMITED)
+4. FREE VERSION AND PRO UPGRADE (UNLIMITED)
 - FREE Version: completely free with no expiration, supports up to 3 folders 
   or files.
 - PRO Version (9.99 EUR one-time payment): unlocks unlimited folders and files 
@@ -93,6 +108,11 @@ How to upgrade to PRO:
    ziogae@libero.it with the reference:
    Sprint Backup Pro - [Your Machine ID]
 3. You will receive your personal Serial Key via email to activate the app.
+
+================================================================================
+  Developed by Ziogae - All rights reserved.
+================================================================================
+
 
 ================================================================================
   Developed by Ziogae - All rights reserved.
